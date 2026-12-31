@@ -1,10 +1,10 @@
 {
   "id": "auraeffects",
   "title": "Aura Effects",
-  "version": "2.2.2-t20.1",
+  "version": "2.2.3-t20",
   "compatibility": {
     "minimum": "14",
-    "verified": "14.367",
+    "verified": "14.370",
     "maximum": "14"
   },
   "authors": [
