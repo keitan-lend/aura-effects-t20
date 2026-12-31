@@ -221,7 +221,7 @@ Isso evita que uma aura continue ativa indevidamente após o personagem deixar d
 ## ℹ️ Compatibilidade e observações
 
 - **Foundry VTT:** versão 14.
-- **Versão verificada:** 14.367.
+- **Versão verificada:** 14.370.
 - **Sistema principal:** Tormenta20.
 - **Dependências obrigatórias:** nenhuma declarada no manifesto.
 - **Idioma:** Português (Brasil), além de outros idiomas herdados do projeto original.
